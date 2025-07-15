@@ -1,1 +1,1 @@
-@enlightened1one 2024          @alphaAnonDev 2025     telegram: @AlphaCodeBase
+@enlightened1one 2024          @alphaAnonDev 2025     telegram: [@AlphaCodeBase](https://t.me/alphacodebase)
